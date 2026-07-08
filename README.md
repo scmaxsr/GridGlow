@@ -175,5 +175,4 @@ https://github.com/scmaxsr/GridGlow/releases/tag/v1.5.2
 
 ## License
 
-No license file is included yet. Until a license is added, all rights are
-reserved by the repository owner.
+GridGlow is released under the MIT License. See `LICENSE` for details.
