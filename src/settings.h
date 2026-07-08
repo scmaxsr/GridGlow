@@ -16,7 +16,7 @@
 #define defaultLedBrightness 20
 #define configFile "/cfg"
 #define portalDomain "gridglow"
-#define firmwareVersion "v1.5.2"
+#define firmwareVersion "v1.5.3"
 #define githubLatestFirmwareUrl "https://github.com/scmaxsr/GridGlow/releases/latest/download/GridGlow_esp8266.bin"
 
 // Fixed wholesale day-ahead price thresholds in EUR/MWh multiplied by 100.

@@ -136,7 +136,7 @@ const char dashboardHTML[] PROGMEM = R"rawliteral(
     const levelColors = { 1: '#00b894', 2: '#55c74d', 3: '#fdcb6e', 4: '#e17055', 5: '#d63031' };
     const levelLabels = { 1: 'Very Cheap', 2: 'Cheap', 3: 'Normal', 4: 'Expensive', 5: 'Very Expensive' };
     let currentFirmwareVersion = '';
-    const latestReleaseApi = 'https://api.github.com/repos/scmaxsr/ENTSOE_Price_Monitor_Led/releases/latest';
+    const latestReleaseApi = 'https://api.github.com/repos/scmaxsr/GridGlow/releases/latest';
 
     function versionParts(version) {
       return version.replace(/^v/i, '').split('.').map(part => parseInt(part, 10) || 0);
