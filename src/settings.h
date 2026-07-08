@@ -17,7 +17,7 @@
 #define configFile "/cfg"
 #define portalDomain "gridglow"
 #define firmwareVersion "v1.5.2"
-#define githubLatestFirmwareUrl "https://github.com/scmaxsr/ENTSOE_Price_Monitor_Led/releases/latest/download/ENTSOE_Price_Monitor_Led_esp8266.bin"
+#define githubLatestFirmwareUrl "https://github.com/scmaxsr/GridGlow/releases/latest/download/GridGlow_esp8266.bin"
 
 // Fixed wholesale day-ahead price thresholds in EUR/MWh multiplied by 100.
 #define priceVeryCheapMax 500
